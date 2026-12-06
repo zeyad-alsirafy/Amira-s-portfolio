@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#34451F" />
   <title>Amira Awad Algnayny | Geography, Surveying &amp; GIS Specialist</title>
   <meta
     name="description"
@@ -22,7 +23,7 @@
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2310243A'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23238F8B' stroke-width='2.5' opacity='0.65'/%3E%3Ccircle cx='32' cy='32' r='11' fill='none' stroke='%234FC3BD' stroke-width='2.5'/%3E%3Cpath d='M32 6v14M32 44v14M6 32h14M44 32h14' stroke='%234FC3BD' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23FFFFFF'/%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2334451F'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%238E7A20' stroke-width='2.5' opacity='0.75'/%3E%3Ccircle cx='32' cy='32' r='11' fill='none' stroke='%23D6C66A' stroke-width='2.5'/%3E%3Cpath d='M32 6v14M32 44v14M6 32h14M44 32h14' stroke='%23D6C66A' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23FFFFFF'/%3E%3C/svg%3E"
   />
 
   <!-- Google Fonts: Fraunces, IBM Plex Sans, IBM Plex Mono -->
@@ -91,12 +92,12 @@
         >
           <defs>
             <pattern id="survey-grid" width="80" height="80" patternUnits="userSpaceOnUse">
-              <path d="M 80 0 L 0 0 0 80" stroke="#4FC3BD" stroke-opacity="0.08" stroke-width="1" />
-              <circle cx="80" cy="80" r="1.5" fill="#4FC3BD" fill-opacity="0.22" />
+              <path d="M 80 0 L 0 0 0 80" stroke="var(--color-accent-text-dark)" stroke-opacity="0.1" stroke-width="1" />
+              <circle cx="80" cy="80" r="1.5" fill="var(--color-accent-text-dark)" fill-opacity="0.25" />
             </pattern>
             <radialGradient id="hero-glow" cx="72%" cy="38%" r="52%">
-              <stop offset="0%" stop-color="#238F8B" stop-opacity="0.18" />
-              <stop offset="100%" stop-color="#10243A" stop-opacity="0" />
+              <stop offset="0%" stop-color="var(--color-accent-text-dark)" stop-opacity="0.14" />
+              <stop offset="100%" stop-color="var(--color-hero)" stop-opacity="0" />
             </radialGradient>
           </defs>
 
@@ -104,7 +105,7 @@
           <rect width="1440" height="820" fill="url(#hero-glow)" />
 
           <!-- Abstract Topographic Contour Lines -->
-          <g stroke="#4FC3BD" stroke-opacity="0.2" stroke-width="1.2">
+          <g stroke="var(--color-accent-text-dark)" stroke-opacity="0.24" stroke-width="1.2">
             <path d="M-60 650 C 180 560, 320 690, 560 580 C 780 480, 960 610, 1180 470 C 1310 390, 1410 420, 1510 350" />
             <path d="M-60 590 C 190 500, 350 620, 580 510 C 810 400, 980 520, 1190 385 C 1320 300, 1420 340, 1510 270" stroke-opacity="0.16" />
             <path d="M-60 530 C 210 440, 380 550, 610 440 C 830 330, 990 430, 1210 300 C 1340 220, 1430 250, 1510 190" stroke-opacity="0.14" />
@@ -117,10 +118,10 @@
           </g>
 
           <!-- Abstract Survey Control Point Markers -->
-          <g stroke="#4FC3BD" fill="none" stroke-width="1.3" opacity="0.55">
+          <g stroke="var(--color-accent-text-dark)" fill="none" stroke-width="1.3" opacity="0.6">
             <!-- Benchmark triangle 1 -->
             <polygon points="1090,265 1099,282 1081,282" />
-            <circle cx="1090" cy="276" r="1.8" fill="#4FC3BD" />
+            <circle cx="1090" cy="276" r="1.8" fill="var(--color-accent-text-dark)" />
             <!-- Crosshair point 2 -->
             <circle cx="880" cy="480" r="6" />
             <path d="M880 468v7M880 485v7M868 480h7M885 480h7" />
@@ -194,8 +195,8 @@
     <!-- Contour Divider -->
     <div class="contour-divider contour-divider--navy-to-white" aria-hidden="true">
       <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
-        <path d="M0,22 C240,4 480,40 720,22 C960,4 1200,40 1440,22" fill="none" stroke="#238F8B" stroke-opacity="0.35" stroke-width="1.2" />
-        <path d="M0,30 C300,12 600,42 900,24 C1140,10 1320,34 1440,28" fill="none" stroke="#244B70" stroke-opacity="0.18" stroke-width="1" />
+        <path d="M0,22 C240,4 480,40 720,22 C960,4 1200,40 1440,22" fill="none" stroke="var(--color-accent)" stroke-opacity="0.35" stroke-width="1.2" />
+        <path d="M0,30 C300,12 600,42 900,24 C1140,10 1320,34 1440,28" fill="none" stroke="var(--color-primary)" stroke-opacity="0.2" stroke-width="1" />
       </svg>
     </div>
 
@@ -291,7 +292,7 @@
     <!-- Contour Divider -->
     <div class="contour-divider contour-divider--white-to-tint" aria-hidden="true">
       <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
-        <path d="M0,26 C320,8 560,40 880,18 C1120,2 1300,34 1440,20" fill="none" stroke="#238F8B" stroke-opacity="0.32" stroke-width="1.2" />
+        <path d="M0,26 C320,8 560,40 880,18 C1120,2 1300,34 1440,20" fill="none" stroke="var(--color-accent)" stroke-opacity="0.32" stroke-width="1.2" />
       </svg>
     </div>
 
@@ -360,7 +361,7 @@
     <!-- Contour Divider -->
     <div class="contour-divider contour-divider--tint-to-white" aria-hidden="true">
       <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
-        <path d="M0,18 C280,38 620,6 960,26 C1180,38 1340,14 1440,24" fill="none" stroke="#238F8B" stroke-opacity="0.32" stroke-width="1.2" />
+        <path d="M0,18 C280,38 620,6 960,26 C1180,38 1340,14 1440,24" fill="none" stroke="var(--color-accent)" stroke-opacity="0.32" stroke-width="1.2" />
       </svg>
     </div>
 
@@ -435,7 +436,7 @@
     <!-- Contour Divider -->
     <div class="contour-divider contour-divider--white-to-tint" aria-hidden="true">
       <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
-        <path d="M0,22 C220,38 480,8 760,24 C1040,40 1260,12 1440,26" fill="none" stroke="#238F8B" stroke-opacity="0.32" stroke-width="1.2" />
+        <path d="M0,22 C220,38 480,8 760,24 C1040,40 1260,12 1440,26" fill="none" stroke="var(--color-accent)" stroke-opacity="0.32" stroke-width="1.2" />
       </svg>
     </div>
 
@@ -518,7 +519,7 @@
     <!-- Contour Divider -->
     <div class="contour-divider contour-divider--tint-to-white" aria-hidden="true">
       <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
-        <path d="M0,26 C360,8 720,40 1080,18 C1260,8 1360,26 1440,22" fill="none" stroke="#238F8B" stroke-opacity="0.32" stroke-width="1.2" />
+        <path d="M0,26 C360,8 720,40 1080,18 C1260,8 1360,26 1440,22" fill="none" stroke="var(--color-accent)" stroke-opacity="0.32" stroke-width="1.2" />
       </svg>
     </div>
 
